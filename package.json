@@ -1,0 +1,22 @@
+{
+  "name": "harmony-midscene-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI phone agent for HarmonyOS NEXT (incl. HarmonyOS 7) via Midscene + HDC — the route for devices where Android accessibility-based agents (e.g. Pinky) are blocked by the system.",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "task": "tsx src/task.ts"
+  },
+  "dependencies": {
+    "@midscene/harmony": "^1.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
