@@ -1,9 +1,14 @@
 import 'dotenv/config';
 import { agentFromHdcDevice } from '@midscene/harmony';
+import { resolveHdcTarget } from './target.js';
 
-// Smoke test: connect to the first HDC device, open Settings, scroll once.
+// Smoke test: connect to an HDC device, open Settings, scroll once.
+// Target: HDC_TARGET env var if set (real device or emulator),
+// otherwise the first connected device.
 // Usage: npm run demo
-const agent = await agentFromHdcDevice(undefined, {
+const target = resolveHdcTarget();
+console.log('HDC target:', target ?? '(first available device)');
+const agent = await agentFromHdcDevice(target, {
   aiActionContext:
     'This is a HarmonyOS NEXT device (HarmonyOS 7). The system language is Chinese. Be conservative: do not confirm purchases, payments or deletions.',
 });
