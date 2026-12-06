@@ -1,6 +1,6 @@
 # harmony-midscene-agent
 
-在**纯血鸿蒙（HarmonyOS NEXT / 鸿蒙 7）**上用 AI 操作手机的工程骨架。
+在 **纯血鸿蒙（HarmonyOS NEXT / 鸿蒙 7）** 上用 AI 操作手机的工程骨架。
 
 ## 为什么不用 Pinky
 
